@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-11-28T19:54:02Z",
+ "updated_utc": "2026-11-28T20:54:02Z",
  "threshold_pct": 20,
  "curves": [
   {
@@ -19,6 +19,15 @@
    "progress_pct": 10.03,
    "graduation_take_pct": 20,
    "graduation_take_creator_pct": 0
+  },
+  {
+   "pool": "EGdUd2i3wq8znu8pboA6mhcVmzs7kmKq3ZVzqmYTyjvK",
+   "base_mint": "GqZJMLLrXKufRvujTct53tzS47rgpyNrgjBgQEv81Tqw",
+   "config": "CcB8quQ6WHRRA9oLpYYT9uSRNFMof1d5QKPDCNJniDua",
+   "quote_mint": "So11111111111111111111111111111111111111112",
+   "progress_pct": 1.228,
+   "graduation_take_pct": 99,
+   "graduation_take_creator_pct": 100
   },
   {
    "pool": "9usQocpJxqrdmGDb569TfRpXF9iHBYkUSHyXwjFnVRkc",
@@ -253,6 +262,42 @@
    "progress_pct": 0.0,
    "graduation_take_pct": 35,
    "graduation_take_creator_pct": 40
+  },
+  {
+   "pool": "6AEo9rgaB1eu5XsnYUyGJufXjkSS2kYXzJtWZJTzMc1b",
+   "base_mint": "3zSXb3HfWTVobxSCypkKV268wgFb77pzBwxBKshdPZYu",
+   "config": "4tBCWKeh67XYsmDzFEWmBGueLMrvYJN45MXEmaVzGdmD",
+   "quote_mint": "So11111111111111111111111111111111111111112",
+   "progress_pct": 0.0,
+   "graduation_take_pct": 20,
+   "graduation_take_creator_pct": 0
+  },
+  {
+   "pool": "84kaMz2p2cufymrGwANW4JRsWgmX8dmTiwBQBNkrcY6z",
+   "base_mint": "AcTVjDer8eo9pftNs8SYQbcv4MEG2PdRernadKzCMEME",
+   "config": "Dfw5hsN73Uh7bePfsp14H8AG9VkuuA8M9W7QJtcmcyEB",
+   "quote_mint": "So11111111111111111111111111111111111111112",
+   "progress_pct": 0.0,
+   "graduation_take_pct": 99,
+   "graduation_take_creator_pct": 100
+  },
+  {
+   "pool": "6eXj2C59FRyzrJ8btax8oXEnoEE97GRawj1eMqzXyQV3",
+   "base_mint": "EnigZtdP4CugCsx6dpGoBW1ry9RBhYo2iobBLSiZC6Bh",
+   "config": "6bUo7mifYtvuNKaxAWaHm8ArbwHThMxmNRRVXNhmsS7u",
+   "quote_mint": "So11111111111111111111111111111111111111112",
+   "progress_pct": 0.0,
+   "graduation_take_pct": 99,
+   "graduation_take_creator_pct": 100
+  },
+  {
+   "pool": "FpetGaHoCSzogRWM5BfPWkm143omUjn52Uakr3VxQ4aK",
+   "base_mint": "windXuSF9wRhGXqfUNtxUYb9MSeEhjJwTMFBQ8To83J",
+   "config": "AwADd2zQUpba2WZ9LydE4hSGzrmNrJWWqN2ywF8rAiBe",
+   "quote_mint": "So11111111111111111111111111111111111111112",
+   "progress_pct": 0.0,
+   "graduation_take_pct": 20,
+   "graduation_take_creator_pct": 100
   }
  ]
 }
