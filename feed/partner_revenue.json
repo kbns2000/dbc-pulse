@@ -1,30 +1,30 @@
 {
- "measured_at": 1795829651.7565923,
- "window_h": 1476.9453906877836,
- "graduations_scored": 83993,
+ "measured_at": 1795916078.2262497,
+ "window_h": 1500.952758788334,
+ "graduations_scored": 85463,
  "totals_sol": {
-  "curve_partner": 5033.42216827472,
+  "curve_partner": 5056.738373027921,
   "migration_partner": 778.3209234204339,
-  "lp_partner": 11232.132074171235,
-  "lp_total": 19553.56729600657,
-  "partner_total": 17043.87516586639,
-  "creator_total": 25884.63086117049,
-  "protocol_curve": 1503.0725228396002,
-  "trade_fee": 7515.362614198
+  "lp_partner": 11506.89208601287,
+  "lp_total": 19882.232530317353,
+  "partner_total": 17341.951382461222,
+  "creator_total": 26710.97366406716,
+  "protocol_curve": 1509.4305768406,
+  "trade_fee": 7547.152884203
  },
  "per_pool_sol": {
-  "median": 8.400320000000002e-05,
-  "p90": 0.07070955920000001,
-  "max": 2553.9789939911293
+  "median": 7.38272e-05,
+  "p90": 0.07040349679999999,
+  "max": 2554.07426580675
  },
  "top_partners": [
   {
    "fee_claimer": "FDyt8jhXXQMtyg5vpphsuQkoRAtJxX3VUCMTNN7g2E2E",
    "pools": 1,
-   "total": 2553.9789939911293,
+   "total": 2554.07426580675,
    "curve": 158.5783643344,
    "migration": 0.0,
-   "lp": 2395.4006296567295
+   "lp": 2395.49590147235
   },
   {
    "fee_claimer": "FAhSCfTXRWP9PJ27eVap3gVBQxXNt7wq1SfZKeX4uxGH",
@@ -37,42 +37,42 @@
   {
    "fee_claimer": "6pdsnYdpLyrWGSSucaZBui9izxQ7Ubg7bYesa8RQbZ7X",
    "pools": 4,
-   "total": 1213.3908884665677,
+   "total": 1213.3912568845678,
    "curve": 101.35140269040001,
    "migration": 0.0,
-   "lp": 1112.0394857761678
+   "lp": 1112.0398541941677
   },
   {
    "fee_claimer": "H4SijuwZe9G3cbLQeZJ15ydEimGpmKCtgxuk9avXZBRG",
    "pools": 1,
-   "total": 1124.7928421405632,
+   "total": 1124.7998526545632,
    "curve": 23.646896852,
    "migration": 0.0,
-   "lp": 1101.1459452885633
+   "lp": 1101.1529558025632
   },
   {
    "fee_claimer": "5Yix3R5nj7iUVVDfrAPvbPKM9j18oAto8eiJ5BjXUn7g",
    "pools": 1,
-   "total": 843.1679740732775,
+   "total": 843.4703340163012,
    "curve": 35.7936774384,
    "migration": 9.6239738905,
-   "lp": 797.7503227443774
-  },
-  {
-   "fee_claimer": "GHByn2iCdiHGxZmosDMQU2CgTNYYN94KG6j2McxPZkV",
-   "pools": 1,
-   "total": 335.0143490273695,
-   "curve": 4.42544715144,
-   "migration": 0.0,
-   "lp": 330.5889018759295
+   "lp": 798.0526826874011
   },
   {
    "fee_claimer": "DFded5krTvsgUCRPW27AskAv1UPFyNkymEmfYUx5aKFK",
    "pools": 1,
-   "total": 324.37612882220003,
+   "total": 510.9834866892,
    "curve": 8.969345219200001,
    "migration": 0.0,
-   "lp": 315.406783603
+   "lp": 502.01414147
+  },
+  {
+   "fee_claimer": "GHByn2iCdiHGxZmosDMQU2CgTNYYN94KG6j2McxPZkV",
+   "pools": 1,
+   "total": 342.02479779135155,
+   "curve": 4.42544715144,
+   "migration": 0.0,
+   "lp": 337.59935063991156
   },
   {
    "fee_claimer": "HRpRPgAa6Y5dxyuGY87Bp6YaG9SB1wxytCov2XTUY6Dm",
@@ -141,34 +141,34 @@
   {
    "fee_claimer": "6ksmnwJ4YEsWq13Xe2E2EBxvTZnstfog8Vkbre1CHkHk",
    "pools": 1,
-   "total": 165.33564455739997,
+   "total": 165.96021022539986,
    "curve": 8.2408876424,
    "migration": 0.0,
-   "lp": 157.09475691499998
+   "lp": 157.71932258299987
   },
   {
    "fee_claimer": "8LedJuF1nmcEBbKgjWG6nu1gJsuaQYJfUiXVh65TX7Ju",
    "pools": 2,
-   "total": 158.13322813707572,
+   "total": 158.1332553245757,
    "curve": 1.7553679928,
    "migration": 152.528,
-   "lp": 3.8498601442757105
+   "lp": 3.8498873317757107
   },
   {
    "fee_claimer": "FmegFuGB1SRLn1cDsvjaJrZDS9G1hGCNZDSsWgCACCgx",
    "pools": 1,
-   "total": 155.20948824906256,
+   "total": 155.2112459722766,
    "curve": 10.865780300800001,
    "migration": 0.0,
-   "lp": 144.34370794826256
+   "lp": 144.34546567147663
   },
   {
    "fee_claimer": "8xrjZev9kBECg761fDd6s4AUs1KYSEwhjQy62HyE5EcP",
    "pools": 1,
-   "total": 151.52983079433088,
+   "total": 151.52985020933087,
    "curve": 17.208857431200002,
    "migration": 0.0,
-   "lp": 134.32097336313086
+   "lp": 134.3209927781309
   },
   {
    "fee_claimer": "9bdRESiJeyAdSBZYKDpnrU3bptqXEhvVNFXRsBizbKem",
