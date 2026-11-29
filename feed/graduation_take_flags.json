@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-11-29T19:54:02Z",
+ "updated_utc": "2026-11-29T20:54:02Z",
  "threshold_pct": 20,
  "curves": [
   {
@@ -12,11 +12,20 @@
    "graduation_take_creator_pct": 0
   },
   {
+   "pool": "Etcw8E5UBmP1FyFN5QfukVYWnLDSVDbn66bqhFSSBZUM",
+   "base_mint": "5G2zJAZKnecz3YuapCkGg27GxudRZYrsr4c1z62PMoon",
+   "config": "Ex4bJBcCRQ7dPS1xjkZj9JNPDrAETxoeT34dpXgNXmTC",
+   "quote_mint": "So11111111111111111111111111111111111111112",
+   "progress_pct": 9.343,
+   "graduation_take_pct": 20,
+   "graduation_take_creator_pct": 0
+  },
+  {
    "pool": "Ej7bVhxEGqYYoLkWgb8sMhVxhpjgzzETqehwCbEAVQSj",
    "base_mint": "vQG5z9Po5zyXk1mSGU3LrAFjw6nDbRAhd7zqDxAMSoh",
    "config": "3hJQVvgXuNcjDcCH25zeCD955ZH8LLom7AVRaFfi3vUs",
    "quote_mint": "6XGHv8KvqJg5Kekr8zydwmpHrJhWSARJZKJNTHJ97UyQ",
-   "progress_pct": 5.049,
+   "progress_pct": 5.077,
    "graduation_take_pct": 20,
    "graduation_take_creator_pct": 0
   },
@@ -26,15 +35,6 @@
    "config": "6YdH4XU1yvcnmEAjtZXt4VQc2KXMDT1JgKYtHG2EwVV5",
    "quote_mint": "So11111111111111111111111111111111111111112",
    "progress_pct": 0.001,
-   "graduation_take_pct": 99,
-   "graduation_take_creator_pct": 100
-  },
-  {
-   "pool": "GQ2qqkGT7CBziAmLhbczdi5rkRAd9i74jLTmJadDGaiv",
-   "base_mint": "RUNN8UPd1ydX7uWNdGj74gj6UBECBfyQhEjANdaeUjK",
-   "config": "4jbJEZDwKf8WMVCvykKWd3UfRipMhP9PuinZ1zmXXECq",
-   "quote_mint": "So11111111111111111111111111111111111111112",
-   "progress_pct": 0.0,
    "graduation_take_pct": 99,
    "graduation_take_creator_pct": 100
   },
@@ -100,6 +100,42 @@
    "progress_pct": 0.0,
    "graduation_take_pct": 99,
    "graduation_take_creator_pct": 100
+  },
+  {
+   "pool": "AuwdHMTRiU5k8Ps6z9DmDev83bFSgHAtLcqw14sWVgSj",
+   "base_mint": "28UCmDwdc9ZEf6MGzw1e1bJTo4qHQCpktSLcBYQamoon",
+   "config": "DGo2jHLVFDxVjAyGuXpUqDVdCyqP8e9phm9DWD9rFE9B",
+   "quote_mint": "So11111111111111111111111111111111111111112",
+   "progress_pct": 0.0,
+   "graduation_take_pct": 99,
+   "graduation_take_creator_pct": 100
+  },
+  {
+   "pool": "GMdvVVZmauTyLf2PkdzGgGpSvfzekMK5B2u3DVpAgk3i",
+   "base_mint": "raisNjngG8H2Q9xS94WoKQ8zaj6aATu5NM7DLNbuexT",
+   "config": "EQSYFWAwbtpoBAtt4yGJYHXXLfV183ig34iKeZnaJi48",
+   "quote_mint": "So11111111111111111111111111111111111111112",
+   "progress_pct": 0.0,
+   "graduation_take_pct": 20,
+   "graduation_take_creator_pct": 100
+  },
+  {
+   "pool": "BZGYheqbBaapQNtWrK2RW91SqaRcgnkR5hKpEH44bGUQ",
+   "base_mint": "EeUsjfvE73JUr7i1ujDJfbrTyDWYa6rWY3meEmmorfi",
+   "config": "Hx1sPqx9EwiS4idNBsnFfjBi2oGVTGZ9QepKvPbNTNug",
+   "quote_mint": "So11111111111111111111111111111111111111112",
+   "progress_pct": 0.0,
+   "graduation_take_pct": 20,
+   "graduation_take_creator_pct": 100
+  },
+  {
+   "pool": "Ee5PUeGkwso7B1LzKHVQ3wLsxoqdhTTozmEoShozKAwB",
+   "base_mint": "8V1MNRYQcvotJsmSHkbF7QT5GXuPxp34rh7FbeaZn9mU",
+   "config": "Em52nXDo3oKpqeZMvAMq7gr6Fnmxbd64znMBtrG4qutW",
+   "quote_mint": "So11111111111111111111111111111111111111112",
+   "progress_pct": 0.0,
+   "graduation_take_pct": 20,
+   "graduation_take_creator_pct": 0
   }
  ]
 }
