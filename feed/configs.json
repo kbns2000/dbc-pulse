@@ -1,9 +1,9 @@
 {
- "updated_utc": "2026-12-01T01:35:42Z",
+ "updated_utc": "2026-12-01T01:54:02Z",
  "configs": [
   {
    "config": "FbKf76ucsQssF7XZBuzScdJfugtsSKwZFYztKsMEhWZM",
-   "pools": 23,
+   "pools": 22,
    "curve_complete": 0,
    "migrated": 0,
    "launches": 0,
@@ -16,7 +16,7 @@
   },
   {
    "config": "unknown",
-   "pools": 23,
+   "pools": 17,
    "curve_complete": 0,
    "migrated": 0,
    "launches": 0,
@@ -315,6 +315,19 @@
   },
   {
    "config": "338v66ZDvJSbSXaJbriFhpDDwheJAvvAMBeBj6LQwgq4",
+   "pools": 2,
+   "curve_complete": 0,
+   "migrated": 0,
+   "launches": null,
+   "completion_rate": null,
+   "instant_share": null,
+   "median_minutes_to_complete": null,
+   "median_swaps": null,
+   "graduation_take_pct": 0,
+   "graduation_take_creator_pct": 0
+  },
+  {
+   "config": "HUgF5icho3T65zFVjWYQoRkVzgCDHXJ9JVkrox8L4ktV",
    "pools": 2,
    "curve_complete": 0,
    "migrated": 0,
@@ -795,19 +808,6 @@
    "graduation_take_creator_pct": 0
   },
   {
-   "config": "6zep1SWJ8ECtQD1Ja7Q4jqZdnBJorF68WWbvLmQ2junT",
-   "pools": 1,
-   "curve_complete": 0,
-   "migrated": 0,
-   "launches": null,
-   "completion_rate": null,
-   "instant_share": null,
-   "median_minutes_to_complete": null,
-   "median_swaps": null,
-   "graduation_take_pct": 0,
-   "graduation_take_creator_pct": 0
-  },
-  {
    "config": "Gx4R4fjJ5XScMkFus6TEyPwDzUX6qHhjTCzMhQoxASLw",
    "pools": 1,
    "curve_complete": 0,
@@ -978,45 +978,6 @@
   },
   {
    "config": "7JikMBSu1G2W3qLQS5bFNFMGbNubyrabjQ6W426KJH8J",
-   "pools": 1,
-   "curve_complete": 0,
-   "migrated": 0,
-   "launches": null,
-   "completion_rate": null,
-   "instant_share": null,
-   "median_minutes_to_complete": null,
-   "median_swaps": null,
-   "graduation_take_pct": 0,
-   "graduation_take_creator_pct": 0
-  },
-  {
-   "config": "AxrdGiHHususYQQtPx9HDPwriiuYpbpQbk5Pvdn6n4Mm",
-   "pools": 1,
-   "curve_complete": 0,
-   "migrated": 0,
-   "launches": null,
-   "completion_rate": null,
-   "instant_share": null,
-   "median_minutes_to_complete": null,
-   "median_swaps": null,
-   "graduation_take_pct": 0,
-   "graduation_take_creator_pct": 0
-  },
-  {
-   "config": "4tsPa5TbwBXpz8z2mpDAEzCb8yRPtkxNaPo1Ta21bkwr",
-   "pools": 1,
-   "curve_complete": 0,
-   "migrated": 0,
-   "launches": null,
-   "completion_rate": null,
-   "instant_share": null,
-   "median_minutes_to_complete": null,
-   "median_swaps": null,
-   "graduation_take_pct": 0,
-   "graduation_take_creator_pct": 0
-  },
-  {
-   "config": "Gg3jhxTX3cqLFZuDFzo4t7v5Jx27vnciT1yzbu48vKBS",
    "pools": 1,
    "curve_complete": 0,
    "migrated": 0,
@@ -1771,19 +1732,6 @@
   },
   {
    "config": "9WtE8XikraDiBKDYBEo4N9vu5zupuNxriXsRUX1RtvgG",
-   "pools": 1,
-   "curve_complete": 0,
-   "migrated": 0,
-   "launches": null,
-   "completion_rate": null,
-   "instant_share": null,
-   "median_minutes_to_complete": null,
-   "median_swaps": null,
-   "graduation_take_pct": 0,
-   "graduation_take_creator_pct": 0
-  },
-  {
-   "config": "HUgF5icho3T65zFVjWYQoRkVzgCDHXJ9JVkrox8L4ktV",
    "pools": 1,
    "curve_complete": 0,
    "migrated": 0,
@@ -3629,6 +3577,58 @@
    "graduation_take_creator_pct": 0
   },
   {
+   "config": "3PcpzfoxkdfUEy37hjUUJ1FQ89jqph28BxVhZTT8g1vD",
+   "pools": 1,
+   "curve_complete": 0,
+   "migrated": 0,
+   "launches": null,
+   "completion_rate": null,
+   "instant_share": null,
+   "median_minutes_to_complete": null,
+   "median_swaps": null,
+   "graduation_take_pct": 0,
+   "graduation_take_creator_pct": 0
+  },
+  {
+   "config": "GRf7NfxzMiHRmGp6wseUdLxpzC58RXAKuRBSt8F96jBF",
+   "pools": 1,
+   "curve_complete": 0,
+   "migrated": 0,
+   "launches": null,
+   "completion_rate": null,
+   "instant_share": null,
+   "median_minutes_to_complete": null,
+   "median_swaps": null,
+   "graduation_take_pct": 0,
+   "graduation_take_creator_pct": 0
+  },
+  {
+   "config": "GmtVBX2ccZYBcHTu9FveQugRVJCcmDwBtNhaz6QEhAnL",
+   "pools": 1,
+   "curve_complete": 0,
+   "migrated": 0,
+   "launches": null,
+   "completion_rate": null,
+   "instant_share": null,
+   "median_minutes_to_complete": null,
+   "median_swaps": null,
+   "graduation_take_pct": 0,
+   "graduation_take_creator_pct": 0
+  },
+  {
+   "config": "BSq5wag7kpVpC3HtyP3MmK436X1Ai4TUJimCMjXTLSR2",
+   "pools": 1,
+   "curve_complete": 0,
+   "migrated": 0,
+   "launches": null,
+   "completion_rate": null,
+   "instant_share": null,
+   "median_minutes_to_complete": null,
+   "median_swaps": null,
+   "graduation_take_pct": 0,
+   "graduation_take_creator_pct": 0
+  },
+  {
    "config": "7VhXbVda8wq5pmVD7VBwxpe4P2U5HGgUEX9sbNb8xuV6",
    "pools": 1,
    "curve_complete": 0,
@@ -3642,7 +3642,20 @@
    "graduation_take_creator_pct": 0
   },
   {
-   "config": "3PcpzfoxkdfUEy37hjUUJ1FQ89jqph28BxVhZTT8g1vD",
+   "config": "2MHuVS8czNEV9mvu35uhL2UPWsrru71cSSx9pU4sYk9r",
+   "pools": 1,
+   "curve_complete": 0,
+   "migrated": 0,
+   "launches": null,
+   "completion_rate": null,
+   "instant_share": null,
+   "median_minutes_to_complete": null,
+   "median_swaps": null,
+   "graduation_take_pct": 5,
+   "graduation_take_creator_pct": 0
+  },
+  {
+   "config": "HFtNpjPdi1F7d23VJov5tMGHy2dRzR2PBy43WgoHMTsk",
    "pools": 1,
    "curve_complete": 0,
    "migrated": 0,
@@ -3668,6 +3681,19 @@
    "graduation_take_creator_pct": 0
   },
   {
+   "config": "7rjW7aEGiVVUmrsfjfVmASQFbtxRZQbimrEtntAKjNnf",
+   "pools": 1,
+   "curve_complete": 0,
+   "migrated": 0,
+   "launches": null,
+   "completion_rate": null,
+   "instant_share": null,
+   "median_minutes_to_complete": null,
+   "median_swaps": null,
+   "graduation_take_pct": 0,
+   "graduation_take_creator_pct": 0
+  },
+  {
    "config": "J18MpqVmo4NBj7s7m4P8BfNRLKYFtrviQt4yWfabXL9V",
    "pools": 1,
    "curve_complete": 0,
@@ -3681,7 +3707,7 @@
    "graduation_take_creator_pct": 0
   },
   {
-   "config": "HFtNpjPdi1F7d23VJov5tMGHy2dRzR2PBy43WgoHMTsk",
+   "config": "4Lz3TQcrpth5bS3fHw97ZMx4VHai9LanzTkgKLhPEdcA",
    "pools": 1,
    "curve_complete": 0,
    "migrated": 0,
@@ -3690,8 +3716,8 @@
    "instant_share": null,
    "median_minutes_to_complete": null,
    "median_swaps": null,
-   "graduation_take_pct": 0,
-   "graduation_take_creator_pct": 0
+   "graduation_take_pct": null,
+   "graduation_take_creator_pct": null
   }
  ]
 }
