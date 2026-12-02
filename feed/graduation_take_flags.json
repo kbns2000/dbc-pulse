@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-02T04:54:02Z",
+ "updated_utc": "2026-12-02T05:54:02Z",
  "threshold_pct": 20,
  "curves": [
   {
@@ -25,7 +25,7 @@
    "base_mint": "vQG5z9Po5zyXk1mSGU3LrAFjw6nDbRAhd7zqDxAMSoh",
    "config": "3hJQVvgXuNcjDcCH25zeCD955ZH8LLom7AVRaFfi3vUs",
    "quote_mint": "6XGHv8KvqJg5Kekr8zydwmpHrJhWSARJZKJNTHJ97UyQ",
-   "progress_pct": 17.546,
+   "progress_pct": 18.17,
    "graduation_take_pct": 20,
    "graduation_take_creator_pct": 0
   },
@@ -35,6 +35,15 @@
    "config": "Ex4bJBcCRQ7dPS1xjkZj9JNPDrAETxoeT34dpXgNXmTC",
    "quote_mint": "So11111111111111111111111111111111111111112",
    "progress_pct": 5.927,
+   "graduation_take_pct": 20,
+   "graduation_take_creator_pct": 0
+  },
+  {
+   "pool": "CcvvPmnFgRa4g4MU7cUiLLAMFn1sKrJMeEEw3nTUMZuy",
+   "base_mint": "7MSNdMSUUYHcWix2uMndhpM9VppvgTF3DLwGtsVjwvcj",
+   "config": "8YAWQRUCfhCihrD3MjSKdWhQQnZJyD8VM2pyHYcuC1vb",
+   "quote_mint": "So11111111111111111111111111111111111111112",
+   "progress_pct": 0.986,
    "graduation_take_pct": 20,
    "graduation_take_creator_pct": 0
   },
