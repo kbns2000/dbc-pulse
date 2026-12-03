@@ -1,32 +1,14 @@
 {
- "updated_utc": "2026-12-03T08:54:01Z",
+ "updated_utc": "2026-12-03T09:54:01Z",
  "threshold_pct": 20,
  "curves": [
-  {
-   "pool": "CAfqxMHTZc4YHdApxgxbMbUpV6U8CTKo8uoixa92DcaS",
-   "base_mint": "6VJnmXSHkC7awLNqb684Metaxmj662noqH83CWCn8zih",
-   "config": "6GdLrNUhNWe2vqp3Hr75pcfMzzc65qruPjRoCERDeHAy",
-   "quote_mint": "So11111111111111111111111111111111111111112",
-   "progress_pct": 23.656,
-   "graduation_take_pct": 22,
-   "graduation_take_creator_pct": 90
-  },
   {
    "pool": "Ej7bVhxEGqYYoLkWgb8sMhVxhpjgzzETqehwCbEAVQSj",
    "base_mint": "vQG5z9Po5zyXk1mSGU3LrAFjw6nDbRAhd7zqDxAMSoh",
    "config": "3hJQVvgXuNcjDcCH25zeCD955ZH8LLom7AVRaFfi3vUs",
    "quote_mint": "6XGHv8KvqJg5Kekr8zydwmpHrJhWSARJZKJNTHJ97UyQ",
-   "progress_pct": 16.449,
+   "progress_pct": 16.441,
    "graduation_take_pct": 20,
-   "graduation_take_creator_pct": 0
-  },
-  {
-   "pool": "CF3UiiYjcXgxvAbKM7wu2F2AdySyQjek9PhfpLgAxhA",
-   "base_mint": "mfYBDYuBkzXeAAcgkJzhqmS8D6VVrjXvhfDBATdseth",
-   "config": "4iRocGhxzmbDJyej5eXT7EoqAnMKCWjwsZaCgfnffEws",
-   "quote_mint": "So11111111111111111111111111111111111111112",
-   "progress_pct": 4.516,
-   "graduation_take_pct": 30,
    "graduation_take_creator_pct": 0
   },
   {
@@ -36,6 +18,15 @@
    "quote_mint": "So11111111111111111111111111111111111111112",
    "progress_pct": 1.655,
    "graduation_take_pct": 20,
+   "graduation_take_creator_pct": 0
+  },
+  {
+   "pool": "CF3UiiYjcXgxvAbKM7wu2F2AdySyQjek9PhfpLgAxhA",
+   "base_mint": "mfYBDYuBkzXeAAcgkJzhqmS8D6VVrjXvhfDBATdseth",
+   "config": "4iRocGhxzmbDJyej5eXT7EoqAnMKCWjwsZaCgfnffEws",
+   "quote_mint": "So11111111111111111111111111111111111111112",
+   "progress_pct": 0.001,
+   "graduation_take_pct": 30,
    "graduation_take_creator_pct": 0
   }
  ]
