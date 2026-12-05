@@ -1,30 +1,30 @@
 {
- "measured_at": 1796348375.359736,
- "window_h": 1621.0352376013993,
- "graduations_scored": 90814,
+ "measured_at": 1796434841.3018157,
+ "window_h": 1645.053589282632,
+ "graduations_scored": 92556,
  "totals_sol": {
-  "curve_partner": 5278.629725896352,
+  "curve_partner": 5303.6888783723525,
   "migration_partner": 796.9736143645339,
-  "lp_partner": 12473.793352893472,
-  "lp_total": 21150.24382184198,
-  "partner_total": 18549.39669315436,
-  "creator_total": 28627.397772725813,
-  "protocol_curve": 1571.7083276468002,
-  "trade_fee": 7858.541638234
+  "lp_partner": 12581.670235003381,
+  "lp_total": 21444.92107553974,
+  "partner_total": 18682.332727740268,
+  "creator_total": 29205.852034446954,
+  "protocol_curve": 1581.5735294564001,
+  "trade_fee": 7907.867647282
  },
  "per_pool_sol": {
-  "median": 5.17184e-05,
-  "p90": 0.0692763624,
-  "max": 2554.2312378251145
+  "median": 4.971480000000001e-05,
+  "p90": 0.0686610728,
+  "max": 2554.243840877587
  },
  "top_partners": [
   {
    "fee_claimer": "FDyt8jhXXQMtyg5vpphsuQkoRAtJxX3VUCMTNN7g2E2E",
    "pools": 1,
-   "total": 2554.2312378251145,
+   "total": 2554.243840877587,
    "curve": 158.5783643344,
    "migration": 0.0,
-   "lp": 2395.6528734907142
+   "lp": 2395.665476543187
   },
   {
    "fee_claimer": "FAhSCfTXRWP9PJ27eVap3gVBQxXNt7wq1SfZKeX4uxGH",
@@ -37,50 +37,50 @@
   {
    "fee_claimer": "6pdsnYdpLyrWGSSucaZBui9izxQ7Ubg7bYesa8RQbZ7X",
    "pools": 4,
-   "total": 1213.4123773874,
+   "total": 1213.4562693614002,
    "curve": 101.35140269040001,
    "migration": 0.0,
-   "lp": 1112.060974697
+   "lp": 1112.104866671
   },
   {
    "fee_claimer": "H4SijuwZe9G3cbLQeZJ15ydEimGpmKCtgxuk9avXZBRG",
    "pools": 1,
-   "total": 1124.8961683465632,
+   "total": 1124.921974801,
    "curve": 23.646896852,
    "migration": 0.0,
-   "lp": 1101.2492714945633
+   "lp": 1101.275077949
   },
   {
    "fee_claimer": "DFded5krTvsgUCRPW27AskAv1UPFyNkymEmfYUx5aKFK",
    "pools": 1,
-   "total": 893.2813182422,
+   "total": 938.4127873642,
    "curve": 8.969345219200001,
    "migration": 0.0,
-   "lp": 884.311973023
+   "lp": 929.443442145
   },
   {
    "fee_claimer": "5Yix3R5nj7iUVVDfrAPvbPKM9j18oAto8eiJ5BjXUn7g",
    "pools": 1,
-   "total": 848.6324793471132,
+   "total": 848.7290901498769,
    "curve": 35.7936774384,
    "migration": 9.6239738905,
-   "lp": 803.2148280182131
+   "lp": 803.311438820977
   },
   {
    "fee_claimer": "FPgQsNzM9kyPYP9bVM5513mDJNbqKGLkAtirSGC9h37F",
    "pools": 1,
-   "total": 472.01555778705375,
+   "total": 515.9598765068733,
    "curve": 69.1458379848,
    "migration": 0.0,
-   "lp": 402.86971980225377
+   "lp": 446.8140385220733
   },
   {
    "fee_claimer": "GHByn2iCdiHGxZmosDMQU2CgTNYYN94KG6j2McxPZkV",
    "pools": 1,
-   "total": 427.5716935977894,
+   "total": 437.8198553047778,
    "curve": 4.42544715144,
    "migration": 0.0,
-   "lp": 423.14624644634944
+   "lp": 433.3944081533378
   },
   {
    "fee_claimer": "HRpRPgAa6Y5dxyuGY87Bp6YaG9SB1wxytCov2XTUY6Dm",
@@ -93,10 +93,10 @@
   {
    "fee_claimer": "GZjYfGyUNQfDChcQ66Gc3ZMcQqPEisyRYe1nPyQhP9bp",
    "pools": 3,
-   "total": 266.740136347,
+   "total": 266.741144787,
    "curve": 41.7479624192,
    "migration": 12.2107033598,
-   "lp": 212.781470568
+   "lp": 212.782479008
   },
   {
    "fee_claimer": "3q5967Gr83oGKUaL11pWexPPHNfm8cWVk5HDUu2CLRQn",
@@ -109,10 +109,10 @@
   {
    "fee_claimer": "B65YoB6bKEyBgS7TjbCxgDebxhH9UNRGocdNXetFcY6K",
    "pools": 1,
-   "total": 214.93617365695002,
+   "total": 214.93766829195002,
    "curve": 191.9020462096,
    "migration": 1.29828305535,
-   "lp": 21.735844392
+   "lp": 21.737339027
   },
   {
    "fee_claimer": "5RGp5tDmrdFnJyVjozDLQSFKS5ZUCfm1bwJSDgjwzuVH",
@@ -125,18 +125,18 @@
   {
    "fee_claimer": "2eY5XXxMMHpuHs2gCHvqpnLeRXHXMhnyXA5vcWfGsPZu",
    "pools": 1,
-   "total": 205.6391627448404,
+   "total": 205.6393756568404,
    "curve": 121.62495682240001,
    "migration": 4.5611504166,
-   "lp": 79.45305550584038
+   "lp": 79.45326841784038
   },
   {
    "fee_claimer": "4FP4tZxbFqAbdnpTxNLjq2U9H2mmxQ2WhCxrqQ2jadFu",
    "pools": 1,
-   "total": 193.2613960866937,
+   "total": 193.2622472636937,
    "curve": 67.71997349120001,
    "migration": 0.0,
-   "lp": 125.54142259549369
+   "lp": 125.54227377249369
   },
   {
    "fee_claimer": "8znvUc6wAoZ9s4vosKVTRDZoAEVN1D9y3dQAohJeS5z6",
@@ -149,34 +149,34 @@
   {
    "fee_claimer": "93jAteuqtTFQLrEYd1Nzp4krjKXeZcueXwcs9DRw3fsk",
    "pools": 1,
-   "total": 177.37602645360002,
+   "total": 177.3857838796,
    "curve": 132.087591116,
    "migration": 18.573598098599998,
-   "lp": 26.714837238999998
+   "lp": 26.72459466499999
   },
   {
    "fee_claimer": "6ksmnwJ4YEsWq13Xe2E2EBxvTZnstfog8Vkbre1CHkHk",
    "pools": 1,
-   "total": 171.03199557739995,
+   "total": 172.07321423839994,
    "curve": 8.2408876424,
    "migration": 0.0,
-   "lp": 162.79110793499996
+   "lp": 163.83232659599994
   },
   {
    "fee_claimer": "25QN1A1vToEvNjr5q8kwCKrDBrQ2pr2K7v4biGUjgc41",
    "pools": 3,
-   "total": 159.97126890099995,
+   "total": 160.06374583899992,
    "curve": 6.288646564,
    "migration": 0.0,
-   "lp": 153.68262233699997
+   "lp": 153.77509927499992
   },
   {
    "fee_claimer": "8LedJuF1nmcEBbKgjWG6nu1gJsuaQYJfUiXVh65TX7Ju",
    "pools": 2,
-   "total": 158.13472472307572,
+   "total": 158.13608637357572,
    "curve": 1.7553679928,
    "migration": 152.528,
-   "lp": 3.85135673027571
+   "lp": 3.8527183807757095
   }
  ],
  "method": "scripts/partner_revenue.py (LP split by config %)"
